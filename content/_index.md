@@ -20,6 +20,7 @@ title: "Teoria dos Grafos"
 - [Lowest Common Ancestor](pdf/aulas/lowest-common-ancestor.pdf)
 - [Mininum Spanning Tree](pdf/aulas/minimum-spanning-tree.pdf)
 - [Menor Caminho](pdf/aulas/menor-caminho.pdf)
+- [Busca Informada](pdf/aulas/busca-informada.pdf)
 
 ## Exercícios {#exercises}
 
